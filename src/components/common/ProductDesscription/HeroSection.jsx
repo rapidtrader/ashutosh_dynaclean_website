@@ -2,7 +2,17 @@
 
 import React, { useState } from "react";
 
+/** Bold a phrase in plain text for key-features HTML rendering */
+function boldPhraseInText(text, phrase = "Sweeper Machine") {
+  if (!text || !phrase) return text;
+  const escaped = phrase.replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
+  return text.replace(new RegExp(escaped, "gi"), (match) => `<strong>${match}</strong>`);
+}
+
 const SweeperComponent = ({ sweeperData }) => {
+  const highlightPhrase = sweeperData.keyFeaturesBoldPhrase ?? "Sweeper Machine";
+  const withHighlight = (text) => boldPhraseInText(text, highlightPhrase);
+
   const [selectedMedia, setSelectedMedia] = useState(
     sweeperData.youtubeVideoId
       ? { type: "video", src: sweeperData.youtubeVideoId }
@@ -23,7 +33,10 @@ const SweeperComponent = ({ sweeperData }) => {
     <section className="bg-white pt-24 pb-16">
       <div className="container mx-auto px-4">
         <div className="md:pl-10 mb-12">
-          <h1 className="text-3xl md:text-4xl">{sweeperData.title}</h1>
+          <h1
+            className="text-3xl md:text-4xl"
+            dangerouslySetInnerHTML={{ __html: withHighlight(sweeperData.title.trim()) }}
+          />
         </div>
 
         <div className="grid grid-cols-1 lg:grid-cols-2 gap-10">
@@ -157,24 +170,40 @@ const SweeperComponent = ({ sweeperData }) => {
           <div className="max-w-4xl mx-auto">
             <p
               className="text-base md:text-lg text-gray-700 leading-relaxed text-justify"
-              dangerouslySetInnerHTML={{ __html: sweeperData.description }}
+              dangerouslySetInnerHTML={{ __html: withHighlight(sweeperData.description) }}
             />
             <h2 className="text-2xl md:text-3xl text-gray-900 mt-12 mb-4 text-center md:text-left">
-              Key Features of the {sweeperData.title}
+              Key Features of the{" "}
+              <span
+                dangerouslySetInnerHTML={{
+                  __html: withHighlight(sweeperData.title.trim()),
+                }}
+              />
             </h2>
             {sweeperData.keyFeaturesIntro && (
-              <p className="text-base md:text-lg text-gray-700 leading-relaxed text-justify mb-6">
-                {sweeperData.keyFeaturesIntro}
-              </p>
+              <p
+                className="text-base md:text-lg text-gray-700 leading-relaxed text-justify mb-6"
+                dangerouslySetInnerHTML={{
+                  __html: withHighlight(sweeperData.keyFeaturesIntro),
+                }}
+              />
             )}
             {sweeperData.keyFeaturesSections ? (
               <div className="space-y-6 text-base md:text-lg text-gray-700 text-justify">
                 {sweeperData.keyFeaturesSections.map((section, index) => (
                   <div key={index}>
-                    <h3 className="text-xl md:text-2xl font-semibold text-gray-900 mb-2">
-                      {section.heading}
-                    </h3>
-                    <p className="leading-relaxed">{section.body}</p>
+                    <h3
+                      className="text-xl md:text-2xl font-semibold text-gray-900 mb-2"
+                      dangerouslySetInnerHTML={{
+                        __html: withHighlight(section.heading),
+                      }}
+                    />
+                    <p
+                      className="leading-relaxed"
+                      dangerouslySetInnerHTML={{
+                        __html: withHighlight(section.body),
+                      }}
+                    />
                   </div>
                 ))}
               </div>
@@ -196,7 +225,7 @@ const SweeperComponent = ({ sweeperData }) => {
 
                 <p
                   className="text-base md:text-lg text-gray-700 leading-relaxed text-justify"
-                  dangerouslySetInnerHTML={{ __html: sweeperData.why_choose_us }}
+                  dangerouslySetInnerHTML={{ __html: withHighlight(sweeperData.why_choose_us) }}
                 />
               </>
             )}
