@@ -28,14 +28,48 @@
   "catalogLink": "/catalogue/vacuum_cleaners/latest/DV-80.pdf",
   "descriptionTitle": "Overview",
   "description": "The DV-80 is a powerful industrial-grade <a href=\"/products/vacuum-cleaner/back-pack-DBP6\" target=\"_blank\" style=\"color: #6f73d6; \">dry and wet industrial vacuum cleaner</a> that is designed to take on the toughest cleaning challenges easily. It comes with the massive 4200W a motor system and an large eight-liter tank made of stainless steel that provides an unstoppable suction force and extends use, which is ideal for factories workshops, warehouses as well as construction areas.It is designed to work as well as you do the DV-80 comes with the robust frame, advanced dust filtering and smoothly-glided wheels to ensure effortless mobility. If it's debris, dust or liquid waste, this machine can handle it all. Nonstop.",
-  "keyFeatures": [
-    "80-Litre Durable Tank – Robust tank capacity ensures longer cleaning time with fewer interruptions.",
-    "Multi-Surface Cleaning – Perfect for cleaning floors, carpets, sofas, office spaces, workshops, and more.",
-    "Portable & Lightweight Design – Easy to move and operate with sturdy wheels and ergonomic handle.",
-    "Dual Function – Wet & Dry Cleaning – Efficiently handles both liquid spills and dry dust, making it ideal for versatile cleaning needs.",
-    "Compact Yet Powerful – Equipped with a 4200W high-suction motor to deliver strong and consistent performance.",
-    "Low Noise Operation – Designed to work efficiently with minimal noise – perfect for home and commercial use.",
-    "Easy Drainage System – Comes with a water drain plug for hassle-free emptying after wet use.",
-    "Washable & Reusable Filter – Environment-friendly design with easily washable filters for long-term use."
-  ]
+
+  "keyFeaturesIntro": "DV-80 industrial vacuum cleaner is built to provide efficient cleaning in the industrial, commercial, and heavy-duty areas. The DV-80 can efficiently deal with dust, dirt, and debris from the working place, thus creating a more clean and organized workspace. This powerful cleaning device is characterized by high suction power, strong construction, easy handling, and high capacity tank.",
+
+  "keyFeaturesSections": [
+    {
+      "heading": "Powerful Suction Performance",
+      "body": "The DV-80 is designed in such a way that it will provide strong suction for cleaning up of dirt and dust. The high efficiency of the suction system ensures that the process of cleaning becomes much easier for the operators. This makes the Best Industrial Vacuum Cleaner suitable for factories, workshops, warehouses, and other demanding environments."
+    },
+    {
+      "heading": "80-Litre Durable Tank",
+      "body": "The Industrial Vacuum Cleaner DV-80 features an 80-litre durable tank, providing ample capacity for collecting dust, dirt, and debris. The large tank capacity helps reduce the frequency of emptying during cleaning operations, allowing users to cover larger areas efficiently. Its durable construction is designed to support regular use in industrial environments."
+    },
+    {
+      "heading": "Low Noise Operation",
+      "body": "The ability to function with low noise production is one of the many strengths of the DV-80, especially considering its use in places where noise production from machinery may be harmful to the surroundings. The design of the vacuum cleaner allows it to achieve cleaning effectively while at the same time keeping quiet operation."
+    },
+    {
+      "heading": "Dual Function – Wet and Dry Cleaning",
+      "body": "The Industrial Vacuum Cleaner DV-80 is designed with a dual-function wet and dry cleaning capability, allowing users to collect both dry dust and debris as well as liquid spills. This dual functionality of the machine makes it an ideal choice for various industrial cleaning needs. With a single solution for both wet and dry cleaning purposes, the DV-80 proves helpful in enhancing the effectiveness of the cleaning process."
+    },
+    {
+      "heading": "Efficient Filtration System",
+      "body": "The DV-80 features an advanced filter system that allows for better dust and particle capture when using the machine to vacuum. The filter system will enhance cleaning effectiveness and minimize the circulation of the collected dust in the environment. It makes the machine ideal for use in cleaning operations."
+    },
+    {
+      "heading": "Heavy-Duty Industrial Construction",
+      "body": "Designed for professional purposes, the Industrial Vacuum Cleaner DV-80 comes in a durable design ideal for tough working environments. The durable design makes the machine capable of undertaking routine cleaning in factories, production units, workshops, warehouses, and commercial places that create dust and debris."
+    },
+    {
+      "heading": "Easy and Convenient Operation",
+      "body": "The DV-80 is designed with user convenience in mind. The efficient operation system makes it easy for the cleaning staff to perform their cleaning operations. User-friendly operation makes it possible for operators to perform cleaning activities easily."
+    },
+    {
+      "heading": "Suitable for Multiple Applications",
+      "body": "The DV-80 is a machine that can be used to collect dust, dirt, debris, and industrial waste products in different professional environments. The DV-80 is ideal for use in manufacturing plants, warehouses, workshops, production sites, businesses, and any other workplace where there is a need for cleaning."
+    },
+    {
+      "heading": "Productive Cleaning Solution",
+      "body": "Through the combination of high suction power, durable 80-liter tank, quiet performance, dual functionality, effective filtration process, and sturdiness, the DV-80 is a suitable solution for heavy duty cleaning needs. These qualities have been created with the intention of assisting in efficient cleaning processes."
+    }
+  ],
+
+  "choose_title": "Conclusion",
+  "why_choose_us": "The Industrial Vacuum Cleaner DV-80 is a practical choice for businesses seeking reliable and efficient cleaning equipment. It possesses strong suction power, an 80-liter tough tank, low noise function, dual-purpose usage, good filtration process, and robust structure. This machine can be used to clean various factory floors, warehouses, workshops, and production plants in order to create a neat and organized work environment."
 }

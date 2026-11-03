@@ -162,20 +162,44 @@ const SweeperComponent = ({ sweeperData }) => {
             <h2 className="text-2xl md:text-3xl text-gray-900 mt-12 mb-4 text-center md:text-left">
               Key Features of the {sweeperData.title}
             </h2>
-            <ul className="list-disc pl-6 space-y-2 text-base md:text-lg text-gray-700 text-justify">
-              {sweeperData.keyFeatures.map((feature, index) => (
-                <li key={index} dangerouslySetInnerHTML={{ __html: feature }} />
-              ))}
-            </ul>
+            {sweeperData.keyFeaturesIntro && (
+              <p className="text-base md:text-lg text-gray-700 leading-relaxed text-justify mb-6">
+                {sweeperData.keyFeaturesIntro}
+              </p>
+            )}
+            {sweeperData.keyFeaturesSections ? (
+              <div className="space-y-6 text-base md:text-lg text-gray-700 text-justify">
+                {sweeperData.keyFeaturesSections.map((section, index) => (
+                  <div key={index}>
+                    <h3 className="text-xl md:text-2xl font-semibold text-gray-900 mb-2">
+                      {section.heading}
+                    </h3>
+                    <p className="leading-relaxed">{section.body}</p>
+                  </div>
+                ))}
+              </div>
+            ) : (
+              sweeperData.keyFeatures && (
+                <ul className="list-disc pl-6 space-y-2 text-base md:text-lg text-gray-700 text-justify">
+                  {sweeperData.keyFeatures.map((feature, index) => (
+                    <li key={index} dangerouslySetInnerHTML={{ __html: feature }} />
+                  ))}
+                </ul>
+              )
+            )}
 
-            <h2 className="text-2xl md:text-3xl text-gray-900 mt-12 mb-4 text-center md:text-left">
-              {sweeperData.choose_title}
-            </h2>
+            {sweeperData.choose_title && sweeperData.why_choose_us && (
+              <>
+                <h2 className="text-2xl md:text-3xl text-gray-900 mt-12 mb-4 text-center md:text-left">
+                  {sweeperData.choose_title}
+                </h2>
 
-            <p
-              className="text-base md:text-lg text-gray-700 leading-relaxed text-justify"
-              dangerouslySetInnerHTML={{ __html: sweeperData.why_choose_us }}
-            />
+                <p
+                  className="text-base md:text-lg text-gray-700 leading-relaxed text-justify"
+                  dangerouslySetInnerHTML={{ __html: sweeperData.why_choose_us }}
+                />
+              </>
+            )}
           </div>
         </div>
       </div>

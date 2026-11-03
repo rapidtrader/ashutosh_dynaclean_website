@@ -36,13 +36,44 @@
   
   "description": "The DRS-90T Ride On Sweeper Machine is an all-in-one cleaning unit designed for use in industrial, commercial, or outdoor spaces. As a <a href=\"/products/sweeper/ride-on-sweeper-DRS180T\" target=\"_blank\" style=\"color: #6f73d6; \">ride On Sweeper machine</a>, it is comfortable to use and performs well while being easy to control. The DRS-90T features modern filtration and dust collection systems, which make it easy to operate. Its ability to remove dirt, dust, and debris with ease allows the DRS-90T to clean parking lots, warehouses, and factory floors.",
 
-  "keyFeatures": [
-    "Enhanced Efficiency: The unit’s strong suction power and wide sweeping path allow it to clear large spaces in short periods of time.",
-    "Optimal Dust Control: Clean air and minimal dust return are ensured thanks to the multi-stage filtration system with a powerful vacuum and filter shaker.",
-    "Easy Maintenance: Brush replacement does not require tools, and important components are easy to access, reducing service costs.",
-    "Increased Operating Time: The DRS-90T can be fitted with a battery system in addition to a fuel-efficient engine, providing extended runtime ideal for long shifts.",
-    "Simple Design: The ergonomic user cabin design ensures perfect seating posture and comfort, with clear controls and excellent visibility for fatigue-free operation.",
-    "Sturdy Construction: The unit is perfect for tough working environments, with impact-resistant body panels and a durable steel frame."
-]
+  "keyFeaturesIntro": "The Ride on Sweeper Machine DRS-90T is an efficient cleaning solution designed for maintaining large commercial, industrial, and outdoor areas. This Ride on Sweeper Machine is designed to help in reducing manual sweeping operations and increasing cleaning efficiency. Ride on Sweeper Machine offers convenience in use, high efficiency of sweeping, and large coverage area for cleaning. This machine can be used in various places including factories, parking areas, roads, and commercial areas.",
+
+  "keyFeaturesSections": [
+    {
+      "heading": "Powerful Cleaning Performance",
+      "body": "DRS-90T is a machine designed to effectively remove dust, dirt, leaves, debris and any dry waste. The efficiency of this machine in removing unnecessary materials while maintaining a cleaner working environment. The machine is particularly useful for areas where conventional manual sweeping can be time-consuming and labour-intensive."
+    },
+    {
+      "heading": "Wide Sweeping Coverage",
+      "body": "A major feature of the Ride on Sweeper Machine DRS-90T is its ability to cover large areas efficiently. Its sweeping system is designed to help operators clean wider surfaces with fewer passes. This can make the machine suitable for industrial facilities, warehouses, parking lots, campuses, roads, and other expansive areas."
+    },
+    {
+      "heading": "Comfortable Ride-On Operation",
+      "body": "The ride-on setup enables the user to have an easy time sitting and operating the machine during cleaning. This design can reduce the physical effort associated with manual sweeping and make extended cleaning tasks more convenient. Easy-to-use controls allow the user to control the operation of the machine."
+    },
+    {
+      "heading": "Efficient Dust and Debris Collection",
+      "body": "The DRS-90T is equipped with a practical collection system designed to gather swept dust and debris. Proper collection prevents any wastage from being distributed on the cleaned surface again. Thus, the Ride on Sweeper Machine becomes effective for maintaining cleanliness in commercial and industrial areas."
+    },
+    {
+      "heading": "Strong and Durable Construction",
+      "body": "The machine is designed for regular cleaning applications and demanding working environments. The durability of the machine makes it suitable to work effectively under normal cleaning activities. With proper care and handling, the machine can serve as part of a normal cleaning program."
+    },
+    {
+      "heading": "Suitable for Multiple Applications",
+      "body": "The Ride on Sweeper Machine DRS-90T can be used across a wide range of applications. The machine is applicable in manufacturing plants, warehouses, parking lots, commercial centers, learning institutions, hospitals, roads, workshops, and any other vast open area. The ability to ride on this machine makes it a good solution to any cleaning process."
+    },
+    {
+      "heading": "Reduce Manual Cleaning Efforts",
+      "body": "Manual cleaning through sweeping may take up a lot of time and effort especially when sweeping a huge area. The DRS-90T is a machine that helps in the automation of the sweeping process such that operators are able to sweep a large surface area."
+    },
+    {
+      "heading": "Easy Maintenance and Serviceability",
+      "body": "Traditional manual sweeping can require considerable time and manpower, particularly when cleaning large areas. The DRS-90T is a machine that helps in the automation of the sweeping process such that operators are able to sweep a large surface area."
+    }
+  ],
+
+  "choose_title": "Why Choose DRS-90T?",
+  "why_choose_us": "Ride on Sweeper Machine DRS-90T features an efficient sweeping system along with wide cleaning capability, comfortable ride, and efficient dust collection capability. This sweeping machine has been developed keeping in mind the need for efficient cleaning and dusting operations by businesses and facilities. DRS-90T is an ideal sweeping machine for cleaning needs on a large scale."
 
 }
