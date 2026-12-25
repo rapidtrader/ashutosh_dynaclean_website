@@ -309,9 +309,8 @@ export default function Footer() {
                       <GoLocation style={{ fontSize: "50px" }} />
 
                       <a href="#" className="hover:text-red-500 transition">
-                        1st floor, 13-B Kattabomman Street, Gandhi Nagar Main Road,
-                        Gandhi Nagar, Ganapathy, Coimbatore, Tamil Nadu,
-                        Pincode-641006
+                      60/7 Leo Towers, 3rd Floor, Sathy Main Road, Athipalayam pirivu, 
+                      Ganapathy, Coimbatore – 641006
                       </a>
                      
                     </p>

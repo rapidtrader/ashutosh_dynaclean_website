@@ -55,7 +55,7 @@ We don't sell or rent your personal information to third parties.`,
     content: `For questions, concerns, or to exercise your rights, contact our Data Protection Officer:
 Email: sales@dynacleanindustries.com
 Phone: +91 7982456944
-Address: 1st floor, 13-B Kattabomman Street, Gandhi Nagar Main Road Gandhi Nagar, Ganapathy, Coimbatore,Tamil Nadu, Pincode-641006`,
+Address:60/7 Leo Towers, 3rd Floor, Sathy Main Road, Athipalayam pirivu, Ganapathy, Coimbatore – 641006`,
   },
   {
     category: "10. Changes to This Policy",
